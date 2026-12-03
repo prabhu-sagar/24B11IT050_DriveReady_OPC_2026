@@ -16,6 +16,8 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local generated data
+# Local generated data & logs
 orders.csv
 chroma_db/
+data/
+*.log
