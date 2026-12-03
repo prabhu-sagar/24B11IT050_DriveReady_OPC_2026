@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-groq
+langgraph
+groq
+openai
+chromadb
+gspread
+google-auth
+google-auth-oauthlib
+python-dotenv
+pydantic
+jupyter
+ipykernel
+grandalf
